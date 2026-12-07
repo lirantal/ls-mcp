@@ -82,16 +82,16 @@
     "@changesets/changelog-github": "^1.0.1",
     "@changesets/cli": "^3.0.3",
     "@types/node": "^26.0.1",
-    "@vitest/coverage-v8": "5.0.5",
+    "@vitest/coverage-v8": "5.1.0",
     "c8": "^12.0.0",
     "eslint-plugin-n": "^18.1.0",
     "eslint-plugin-security": "^4.0.0",
     "markdownlint-cli": "0.50.0",
-    "oxfmt": "0.75.0",
-    "oxlint": "1.90.0",
+    "oxfmt": "0.77.0",
+    "oxlint": "1.92.0",
     "typescript": "~6.0.3",
-    "vite-plus": "1.4.0",
-    "vitest": "5.0.5"
+    "vite-plus": "1.5.0",
+    "vitest": "5.1.0"
   },
   "c8": {
     "exclude": [
