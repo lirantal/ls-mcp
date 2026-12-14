@@ -87,10 +87,10 @@
     "eslint-plugin-n": "^18.1.0",
     "eslint-plugin-security": "^4.0.0",
     "markdownlint-cli": "0.50.0",
-    "oxfmt": "0.77.0",
-    "oxlint": "1.92.0",
+    "oxfmt": "0.78.0",
+    "oxlint": "1.93.0",
     "typescript": "~6.0.3",
-    "vite-plus": "1.5.0",
+    "vite-plus": "1.6.0",
     "vitest": "5.1.0"
   },
   "c8": {
